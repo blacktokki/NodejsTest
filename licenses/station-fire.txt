@@ -1,0 +1,13 @@
+Station fire animation
+
+Copyright Zouavman Le Zouave. Licensed under Creative Commons Attribution-ShareAlike 4.0 International.
+Source: Fire burning.ogv
+https://commons.wikimedia.org/wiki/File:Fire_burning.ogv
+License: https://creativecommons.org/licenses/by-sa/4.0/
+
+The station-fire atlas is an adaptation of the source video: excerpted and resized,
+dark background separated with a continuous luminance matte and straight-alpha colour recovery,
+and crossfaded for a repeating animation.
+The derived atlas is distributed under CC BY-SA 4.0. Attribution does not imply endorsement.
+
+The atlas can be regenerated using scripts/assets/build-station-fire.mjs in the source project.
