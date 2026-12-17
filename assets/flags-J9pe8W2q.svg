@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <rect id="edge" x=".5" y=".5" width="47" height="31" fill="none" stroke="#181e19" stroke-opacity=".28"/>
+    <path id="star" d="M0-5 1.12-1.55 4.76-1.55 1.82.59 2.94 4.05 0 1.91-2.94 4.05-1.82.59-4.76-1.55-1.12-1.55Z"/>
+    <g id="stars" fill="#fffdf1">
+      <use href="#star" x="7"/><use href="#star" x="21"/><use href="#star" x="35"/><use href="#star" x="49"/>
+      <use href="#star" x="63"/><use href="#star" x="77"/><use href="#star" x="91"/><use href="#star" x="105"/>
+    </g>
+    <path id="sword" d="M-1.8-11 0-16 1.8-11V6H5V8H1.3V14H2V16H-2V14H-1.3V8H-5V6H-1.8Z"/>
+  </defs>
+
+  <symbol id="britain" viewBox="0 0 48 32">
+    <rect width="48" height="32" fill="#21375c"/>
+    <path d="M0 0 48 32M0 32 48 0" stroke="#fffdf1" stroke-width="7"/>
+    <path d="M0 1.4 24 17.4M24 14.6 48 30.6M0 33.4 24 17.4M24 14.6 48-1.4" stroke="#b82f3e" stroke-width="2.4"/>
+    <path d="M24 0V32M0 16H48" stroke="#fffdf1" stroke-width="11"/>
+    <path d="M24 0V32M0 16H48" stroke="#b82f3e" stroke-width="6"/>
+    <use href="#edge"/>
+  </symbol>
+
+  <symbol id="poland" viewBox="0 0 48 32">
+    <path fill="#fffdf1" d="M0 0h48v16H0z"/>
+    <path fill="#c32a47" d="M0 16h48v16H0z"/>
+    <use href="#edge"/>
+  </symbol>
+
+  <symbol id="france" viewBox="0 0 48 32">
+    <path fill="#22395e" d="M0 0h16v32H0z"/>
+    <path fill="#fffdf1" d="M16 0h16v32H16z"/>
+    <path fill="#cc3c3a" d="M32 0h16v32H32z"/>
+    <use href="#edge"/>
+  </symbol>
+
+  <symbol id="germany" viewBox="0 0 48 32">
+    <rect width="48" height="32" fill="#717e7b"/>
+    <path fill="#171c1d" stroke="#fffdf1" stroke-width="1.6" stroke-linejoin="round"
+      d="M17 3H31Q28 9 28 12Q31 12 37 9V23Q31 20 28 20Q28 23 31 29H17
+         Q20 23 20 20Q17 20 11 23V9Q17 12 20 12Q20 9 17 3Z"/>
+    <use href="#edge"/>
+  </symbol>
+
+  <symbol id="soviet" viewBox="0 0 48 32">
+    <rect width="48" height="32" fill="#bb302b"/>
+    <g fill="#ffd05c">
+      <use href="#star" transform="translate(13 5) scale(.58)"/>
+      <path d="M7 13L12 8H16L13 11L20 18L18 20L11 13L9 15Z"/>
+      <path d="M15 8Q26 14 19 21Q14 25 9 21L6 24L4 22L8 18Q12 22 17 19Q22 15 15 8Z"/>
+    </g>
+    <use href="#edge"/>
+  </symbol>
+
+  <symbol id="south-korea" viewBox="0 0 48 32">
+    <rect width="48" height="32" fill="#fffdf6"/>
+    <g transform="translate(24 16) rotate(33.69)">
+      <circle r="8" fill="#ba3441"/>
+      <path d="M-8 0A4 4 0 0 0 0 0A4 4 0 0 1 8 0A8 8 0 0 1-8 0" fill="#22528a"/>
+      <path d="M-17-4v8m2-8v8m2-8v8M13-4v8m2-8v8m2-8v8" stroke="#202222" stroke-width="1.35"/>
+      <path d="M12 0h6" stroke="#fffdf6"/>
+    </g>
+    <g transform="translate(24 16) rotate(-33.69)">
+      <path d="M-17-4v8m2-8v8m2-8v8M13-4v8m2-8v8m2-8v8" stroke="#202222" stroke-width="1.35"/>
+      <path d="M-16 0h2M12 0h2m2 0h2" stroke="#fffdf6"/>
+    </g>
+    <use href="#edge"/>
+  </symbol>
+
+  <symbol id="north-korea" viewBox="0 0 48 32">
+    <rect width="48" height="32" fill="#244e89"/>
+    <path stroke="#fffdf1" stroke-width="20" d="M0 16H48"/>
+    <path stroke="#bf3137" stroke-width="17" d="M0 16H48"/>
+    <circle cx="15" cy="16" r="7.5" fill="#fffdf1"/>
+    <use href="#star" transform="translate(15 16) scale(1.42)" fill="#bf3137"/>
+    <use href="#edge"/>
+  </symbol>
+
+  <symbol id="usa" viewBox="0 0 48 32">
+    <rect width="48" height="32" fill="#b23640"/>
+    <path d="M0 3.69H48M0 8.62H48M0 13.54H48M0 18.46H48M0 23.38H48M0 28.31H48"
+      stroke="#fffdf1" stroke-width="2.46"/>
+    <rect width="22.4" height="17.23" fill="#263b61"/>
+    <g transform="scale(.2)">
+      <use href="#stars" y="7"/><use href="#stars" y="21"/><use href="#stars" y="36"/>
+      <use href="#stars" y="50"/><use href="#stars" y="65"/><use href="#stars" y="79"/>
+    </g>
+    <use href="#edge"/>
+  </symbol>
+
+  <symbol id="swords" viewBox="0 0 48 32">
+    <g transform="translate(24 16)" fill="currentColor">
+      <use href="#sword" transform="rotate(-45)"/>
+      <use href="#sword" transform="rotate(45)"/>
+    </g>
+  </symbol>
+</svg>
