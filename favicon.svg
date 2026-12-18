@@ -1,1 +1,71 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><rect width="32" height="32" rx="4" fill="#273222"/><path d="M9 3v26M23 3v26M7 7h18M7 14h18M7 21h18M7 28h18" fill="none" stroke="#c6b57e" stroke-width="2"/><path d="m16 5 9 8-9 8-9-8z" fill="#7d8e60" stroke="#eee3bf"/><path d="M16 13V3" stroke="#eee3bf" stroke-width="3"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <title>Railway Guns</title>
+  <style>
+    @media (max-width: 40px) {
+      .detail { display: none }
+    }
+  </style>
+  <defs>
+    <clipPath id="frame"><rect width="128" height="128" rx="18"/></clipPath>
+    <radialGradient id="land" cx=".44" cy=".4" r=".72">
+      <stop stop-color="#c0bd87"/>
+      <stop offset="1" stop-color="#7c855c"/>
+    </radialGradient>
+    <pattern id="field" width="4" height="4" patternUnits="userSpaceOnUse">
+      <path d="M0 1H4" stroke="#515c39" stroke-width="1.4"/>
+    </pattern>
+    <radialGradient id="canopy" cx=".35" cy=".24" r=".73">
+      <stop stop-color="#99aa65"/>
+      <stop offset=".52" stop-color="#697f46"/>
+      <stop offset="1" stop-color="#405531"/>
+    </radialGradient>
+    <g id="grove" stroke="#455933" stroke-width="1">
+      <ellipse cx="3" cy="3" rx="14" ry="10" fill="#314226" opacity=".32"/>
+      <circle cx="-6" cy="-3" r="6.5" fill="url(#canopy)"/>
+      <circle cx="6.5" cy="1" r="7" fill="url(#canopy)"/>
+      <circle cx="3" cy="-6" r="5" fill="url(#canopy)"/>
+      <circle cx="-3" cy="5" r="5.7" fill="url(#canopy)"/>
+    </g>
+    <path id="bed" d="M-110 0H110"/>
+    <path id="rails" d="M-110-10H110M-110 10H110"/>
+    <g id="station">
+      <path d="M-10 0V-50H10V0Z"/>
+      <circle r="27"/>
+    </g>
+    <filter id="relief">
+      <feTurbulence type="fractalNoise" baseFrequency=".046" numOctaves="4" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+    </filter>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect x="-8" y="-8" width="144" height="144" fill="url(#land)"/>
+    <rect class="detail" x="-8" y="-8" width="144" height="144" filter="url(#relief)" opacity=".5"
+        style="mix-blend-mode:soft-light"/>
+    <g class="detail" opacity=".19" fill="url(#field)" stroke="#475a36">
+      <path d="M-8 45h44v67H-8Z" transform="rotate(16 20 70)"/>
+      <path d="M90 5h48v76H90Z" transform="rotate(-18 112 32)"/>
+    </g>
+    <g class="detail">
+      <use href="#grove" transform="translate(25 110) rotate(25) scale(.92)"/>
+      <use href="#grove" transform="translate(12 93) scale(.7)"/>
+      <use href="#grove" transform="translate(120 53) rotate(155) scale(.85)"/>
+      <use href="#grove" transform="translate(58 6) rotate(-12) scale(.76)"/>
+    </g>
+    <g transform="translate(64 64) rotate(45)" fill="none">
+      <use href="#bed" stroke="#574d3e" stroke-width="42"/>
+      <use href="#bed" stroke="#ad6955" stroke-width="39"/>
+      <use href="#bed" stroke="#8e8269" stroke-width="29"/>
+      <use href="#bed" stroke="#39392c" stroke-width="31" stroke-dasharray="6 6" stroke-dashoffset="1"/>
+      <use href="#bed" stroke="#695b42" stroke-width="29" stroke-dasharray="4 8"/>
+      <use href="#rails" stroke="#303b31" stroke-width="7"/>
+      <use href="#rails" stroke="#c5c6ab" stroke-width="3.6"/>
+      <use href="#rails" stroke="#ebe3c6" transform="translate(0 -1)"/>
+    </g>
+    <g transform="translate(62 66) rotate(45)">
+      <use href="#station" transform="translate(2 2)" fill="#242e20" stroke="#242e20" stroke-width="13" opacity=".35"/>
+      <use href="#station" fill="#f5f0d7" stroke="#f5f0d7" stroke-width="11"/>
+      <use href="#station" fill="#2c3329"/>
+      <circle r="5.5" fill="#f1edd7"/>
+    </g>
+  </g>
+</svg>
